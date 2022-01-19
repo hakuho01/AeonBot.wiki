@@ -1,6 +1,9 @@
 ## Home
 [home](https://github.com/hakuho01/AeonBot/wiki)
 
+## 開発メモ
+[今まで起きたトラブル](https://github.com/hakuho01/AeonBot/wiki/%E4%BB%8A%E3%81%BE%E3%81%A7%E8%B5%B7%E3%81%8D%E3%81%9F%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%EF%BC%88%E3%81%A8%E3%81%9D%E3%81%AE%E8%A7%A3%E6%B1%BA%EF%BC%89)
+
 ## メンション時の機能
 [ランダムで文章を返答する](https://github.com/hakuho01/AeonBot/wiki/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%81%A7%E6%96%87%E7%AB%A0%E3%82%92%E8%BF%94%E7%AD%94%E3%81%99%E3%82%8B)
 
