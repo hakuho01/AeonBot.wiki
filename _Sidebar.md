@@ -4,7 +4,7 @@
 ## 開発メモ
 [開発環境](https://github.com/hakuho01/AeonBot/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83)
 
-[コード規約とか](https://github.com/hakuho01/AeonBot/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E8%A6%8F%E7%B4%84%E3%81%A8%E3%81%8B%E9%96%8B%E7%99%BA%E3%83%AB%E3%83%BC%E3%83%AB)
+[コード規約とか開発ルール](https://github.com/hakuho01/AeonBot/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E8%A6%8F%E7%B4%84%E3%81%A8%E3%81%8B%E9%96%8B%E7%99%BA%E3%83%AB%E3%83%BC%E3%83%AB)
 
 [設計概要](https://github.com/hakuho01/AeonBot/wiki/%E8%A8%AD%E8%A8%88%E6%A6%82%E8%A6%81)
 
