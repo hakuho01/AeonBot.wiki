@@ -30,6 +30,6 @@ SCHEMA_ENV = ENV['SCHEMA_ENV']
 datasets = Sequel.postgres(DB_NAME, user: DB_USER, password: DB_PASS, host: DB_HOST) # DB接続
 puts datasets['SELECT * FROM #{SCHEMA_ENV}.planes'].to_a # スキーマとテーブルを指定して接続し配列で返す
 ~~~
-この例だと`SCHEMA_ENV`で指定したスキーマの`planes`テーブルのすべてを配列として出力します。
-※本番の環境変数では本番用スキーマを指定するために`SCHEMA_ENV = 'aeonbot_prd'`となっています。
-ローカルでは開発用スキーマを指定するためにローカルの`.env`上では`SCHEMA_ENV = 'aeonbot_dev'`を指定してください。
+この例だと`SCHEMA_ENV`で指定したスキーマの`planes`テーブルのすべてを配列として出力します。  
+※本番の環境変数では本番用スキーマを指定するために`SCHEMA_ENV = 'aeonbot_prd'`となっています。  
+ローカルでは開発用スキーマを指定するためにローカルの`.env`は`SCHEMA_ENV = 'aeonbot_dev'`と設定してください。
